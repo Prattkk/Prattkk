@@ -1,77 +1,51 @@
 # Prateek Verma
 
-AI Engineer · GenAI · LLM Pipelines · Agentic AI · Multi-Agent Systems
+**AI Engineer** building agentic AI systems, LLM applications, and financial data pipelines.
 
-MSBA, Gies College of Business, UIUC (May 2026) · GPA 3.96 · B.E. CSE, Chitkara University (9.91 CGPA)  
-3+ years building GenAI systems, LLM pipelines, and agentic AI workflows · Urbana, IL · Open to US-wide relocation
+MS Business Analytics, University of Illinois Urbana-Champaign (GPA 3.96) · B.E. Computer Science, Chitkara University (9.91/10)
+Chicago, IL
 
 [Portfolio](https://prattkk.github.io/prateek-portfolio/) · [LinkedIn](https://www.linkedin.com/in/prateek-verma11/) · vermaprateek1109@gmail.com
 
 ---
 
-## What I Build
+## What I build
 
-- 🤖 Multi-agent agentic AI systems (Microsoft Copilot Studio, Power Automate)
-- 🔗 LLM-powered applications with RAG pipelines and prompt orchestration
-- ⚙️ Full-stack AI integrations (Python FastAPI + React + TypeScript + SAP)
-- ☁️ End-to-end cloud data pipelines (AWS Kinesis, Lambda, S3, Glue, Athena)
-- 📊 GenAI advisory systems and intelligent automation workflows
+- **Agentic and multi-agent AI systems** with the Claude and OpenAI APIs, MCP, LangChain, LangGraph, and Microsoft Copilot Studio
+- **LLM applications** with RAG, vector search, and evaluation harnesses that catch failures before users do
+- **Financial data pipelines** with point-in-time correctness, using SEC EDGAR, DuckDB, Polars, Dagster, and dbt
+- **Full-stack AI tools** with Python FastAPI, React, and TypeScript
+- **Cloud data pipelines** on AWS: Kinesis, Lambda, S3, Glue, Step Functions, and Athena
 
----
+## Research
 
-## 🏆 Achievements
+- **PACT: Protocols for Agent Coordination in Trading.** First-author study of how teams of LLM trading agents coordinate, evaluated against matched baselines with reproducible experiments and an implementation audit. Under review at PAKDD 2027. [Code](https://github.com/Prattkk/PACT)
 
-- 🥇 1st Place — Gies AI for Impact Challenge 2026 (Business Technology Track) | Magelli Scout: 6-agent AI system on Microsoft Copilot Studio scoring consulting prospects from job postings, delivering automated intelligence briefs via Power Automate — zero human intervention
-- 🥇 1st Place — Project Nexus, Gies Interdisciplinary Case Competition (April 2026) | Walmart smart commerce go-to-market: 86-drone fleet, 779 daily orders, $13.7M Year 1 revenue model
-- 🚀 COZAD 2026 Competitor — Second Opinion: AI-powered clinical document summarization startup, co-founded with Suyash Sawant
+## Featured projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [PACT](https://github.com/Prattkk/PACT) | Coordination protocols for teams of LLM trading agents, benchmarked against matched baselines | Python, Claude API, backtesting |
+| Institutional Positioning Agent | SEC 13F pipeline with EDGAR ingestion, OpenFIGI CUSIP-to-ticker resolution, and a 36-check evaluation harness | Python, SQLite, FastAPI, React |
+| [Magelli Scout](https://github.com/Prattkk/magelli-scout) | 6-agent prospect intelligence system that reads job postings as capability-gap signals. 1st Place, Gies AI for Impact Buildathon 2026 | Copilot Studio, Power Automate, Power BI |
+| [Short-Alpha Intelligence Pod](https://github.com/Prattkk/short-alpha-intelligence-pod) | 4-agent short squeeze detection combining news sentiment, retail signals, and short interest | Python, NewsAPI, VADER |
+| [Second Opinion](https://github.com/Prattkk/second-opinion-healthcare-ai) | LLM tool that turns fragmented medical records into a doctor-ready clinical summary. COZAD 2026 Demo Day | Python, OCR, LLMs |
+| [UrbanFleet](https://github.com/Prattkk/urbanfleet-aws-pipeline) | Real-time serverless fleet tracking pipeline | AWS Kinesis, Lambda, S3, Glue, Athena |
+| [AnswerConnect AI](https://github.com/Prattkk/wolters-kluwer-answerconnect-ai) | RAG-based proactive advisory system design for tax and audit (Wolters Kluwer practicum) | GenAI, RAG, prompt orchestration |
 
-## Featured Projects
+## Achievements
 
-- **[Magelli Scout](https://github.com/Prattkk/magelli-scout)** — Multi-agent AI job fit scoring on Microsoft Copilot Studio + Power BI; 1st Place, Gies AI for Impact Challenge 2026
-- **[Second Opinion](https://github.com/Prattkk/second-opinion-healthcare-ai)** — Co-founded healthcare AI startup; freemium SaaS for AI-assisted physician second opinions (COZAD 2026)
-- **[Short-Alpha Intelligence Pod](https://github.com/Prattkk/short-alpha-intelligence-pod)** — Multi-agent short squeeze detection using NewsAPI, Reddit, and SEC data with ML signals
-- **[UrbanFleet AWS Data Pipeline](https://github.com/Prattkk/urbanfleet-aws-pipeline)** — Serverless pipeline: Kinesis → Lambda → S3 → Glue → Step Functions → Athena (BADM 558 capstone)
-- **[Wolters Kluwer AnswerConnect AI](https://github.com/Prattkk/wolters-kluwer-answerconnect-ai)** — GenAI legal research assistant; NLP + RAG pipeline, UIUC MSBA practicum
-- **[Project Nexus](https://github.com/Prattkk/project-nexus)** — Walmart drone delivery GTM strategy; $13.7M Year 1 revenue model; 1st Place, Gies Case Competition 2026
-- **[European Football Transfer BI](https://github.com/Prattkk/European-Football-Transfer-BI)** — Tableau + DAX + ML dashboard for transfer market analytics
-- **[Yelp Restaurant Location Analytics](https://github.com/Prattkk/yelp-azure-sql-restaurant-analytics)** — Azure SQL + Python + Marimo for restaurant performance insights
+- 1st Place, Gies AI for Impact Buildathon 2026 (Business Technology Track)
+- 1st Place, Gies Interdisciplinary Case Competition 2026 ([Project Nexus](https://github.com/Prattkk/project-nexus))
+- Demo Day, COZAD New Venture Challenge 2026 (Second Opinion)
 
----
+## Tech stack
 
-## 🛠️ Tech Stack
+**AI and LLMs:** Agentic AI, Multi-Agent Systems, LangChain, LangGraph, RAG, Vector Databases (Pinecone, ChromaDB, pgvector), Embeddings, Hugging Face, MCP, Claude API, OpenAI API, Copilot Studio
 
-**AI & GenAI:**
-![GenAI](https://img.shields.io/badge/GenAI-412991?style=flat&logo=openai&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM_Pipelines-FF6F00?style=flat&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0052CC?style=flat&logoColor=white)
-![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-258FFA?style=flat&logo=microsoft&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=microsoft&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-00897B?style=flat&logoColor=white)
+**Data engineering:** Python (Pandas, NumPy, Polars), SQL, DuckDB, Dagster, dbt, Pandera, Docker, AWS, Azure
 
-**Engineering:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+**Application:** FastAPI, React, TypeScript, Git
 
-**Cloud:**
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+**Analytics:** Power BI, Tableau, Scikit-Learn
 
-**Analytics:**
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
----
-
-## 💼 Open to Work
-
-Targeting **AI Engineer · Generative AI Engineer · AI Business Analyst · Data Analyst · Business Analyst** roles across the US.  
-Available immediately.
-
-📧 vermaprateek1109@gmail.com · [LinkedIn](https://www.linkedin.com/in/prateek-verma11/) · [Portfolio](https://prattkk.github.io/prateek-portfolio/)
