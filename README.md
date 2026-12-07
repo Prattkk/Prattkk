@@ -2,7 +2,7 @@
 
 **AI Engineer** building agentic AI systems, LLM applications, and financial data pipelines.
 
-MS Business Analytics, University of Illinois Urbana-Champaign (GPA 3.96) · B.E. Computer Science, Chitkara University (9.91/10)
+MS Business Analytics, University of Illinois Urbana-Champaign (GPA 3.96) · B.E. Computer Science, Chitkara University (9.91/10)  
 Chicago, IL
 
 [Portfolio](https://prattkk.github.io/prateek-portfolio/) · [LinkedIn](https://www.linkedin.com/in/prateek-verma11/) · vermaprateek1109@gmail.com
