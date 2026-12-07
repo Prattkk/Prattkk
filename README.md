@@ -26,7 +26,7 @@ Chicago, IL
 | Project | What it does | Stack |
 |---|---|---|
 | [PACT](https://github.com/Prattkk/PACT) | Coordination protocols for teams of LLM trading agents, benchmarked against matched baselines | Python, Claude API, backtesting |
-| Institutional Positioning Agent | SEC 13F pipeline with EDGAR ingestion, OpenFIGI CUSIP-to-ticker resolution, and a 36-check evaluation harness | Python, SQLite, FastAPI, React |
+| [Institutional Positioning Agent](https://github.com/Prattkk/13f-positioning-agent) | SEC 13F pipeline with EDGAR ingestion, OpenFIGI CUSIP-to-ticker resolution, and a 36-check evaluation harness | Python, SQLite, FastAPI, React |
 | [Magelli Scout](https://github.com/Prattkk/magelli-scout) | 6-agent prospect intelligence system that reads job postings as capability-gap signals. 1st Place, Gies AI for Impact Buildathon 2026 | Copilot Studio, Power Automate, Power BI |
 | [Short-Alpha Intelligence Pod](https://github.com/Prattkk/short-alpha-intelligence-pod) | 4-agent short squeeze detection combining news sentiment, retail signals, and short interest | Python, NewsAPI, VADER |
 | [Second Opinion](https://github.com/Prattkk/second-opinion-healthcare-ai) | LLM tool that turns fragmented medical records into a doctor-ready clinical summary. COZAD 2026 Demo Day | Python, OCR, LLMs |
